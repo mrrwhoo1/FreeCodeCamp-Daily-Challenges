@@ -6,7 +6,6 @@ Given a string, return "digits" if the string has more digits than letters, "let
     Digits consist of 0-9.
     Letters consist of a-z in upper or lower case.
     Ignore any other characters.
-
 """
 
 def digits_or_letters(s):
