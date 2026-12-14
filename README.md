@@ -16,23 +16,6 @@ FreeCodeCamp-Daily-Challenges/
 │   ├── August-11_VowelBalance.py
 │   ├── August-12_BaseCheck.py
 │   ├── August-13_FibonacciSequence.py
-│   ├── August-14_SPACEJAM.py
-│   ├── August-15_jbelmuText.py
-│   ├── August-16_AnagramChecker.py
-│   ├── August-17_TargetedSum.py
-│   ├── August-18_Factorializer.py
-│   ├── August-19_SumSquares.py
-│   ├── August-20_3Strikes.py
-│   ├── August-21_MilePace.py
-│   ├── August-22_MessageDecoder.py
-│   ├── August-23_UnaturalPrime.py
-│   ├── August-24_CharacterBattle.py
-│   ├── August-25_ReverseParenthesis.py
-│   ├── August-26_CamelCase.py
-│   ├── August-27_UnorderOfOperations.py
-│   ├── August-28_SecondBest.py
-│   ├── August-29_CandleLight.py
-│   ├── August-30_ArrayDuplicates.py
 │   └── August-31_HexGenerator.py
 └── September-2025/
     ├── September-1_Tribonacci_Sequence.py
