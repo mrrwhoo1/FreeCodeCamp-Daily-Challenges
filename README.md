@@ -16,11 +16,43 @@ FreeCodeCamp-Daily-Challenges/
 │   ├── August-11_VowelBalance.py
 │   ├── August-12_BaseCheck.py
 │   ├── August-13_FibonacciSequence.py
+│   ├── August-14_SPACEJAM.py
+│   ├── August-15_jbelmuText.py
+│   ├── August-16_AnagramChecker.py
+│   ├── August-17_TargetedSum.py
+│   ├── August-18_Factorializer.py
+│   ├── August-19_SumSquares.py
+│   ├── August-20_3Strikes.py
+│   ├── August-21_MilePace.py
+│   ├── August-22_MessageDecoder.py
+│   ├── August-23_UnaturalPrime.py
+│   ├── August-24_CharacterBattle.py
+│   ├── August-25_ReverseParenthesis.py
+│   ├── August-26_CamelCase.py
+│   ├── August-27_UnorderOfOperations.py
+│   ├── August-28_SecondBest.py
+│   ├── August-29_CandleLight.py
+│   ├── August-30_ArrayDuplicates.py
 │   └── August-31_HexGenerator.py
 └── September-2025/
-    ├── September-1_Tribonacci_Sequence.py
-    ├── September-3_Pangram.py
-    └── September-4_VowelRepeater.py
+    ├── September-01_Tribonacci_Sequence.py
+    ├── September-03_Pangram.py
+    ├── September-04_VowelRepeater.py
+    ├── September-09_AllUnique.py
+    ├── September-10_ArrayDiff.py
+    ├── September-11_ReverseSentence.py
+    ├── September-13_MissingNumbers.py
+    ├── September-14_WordFrequency.py
+    ├── September-18_FillTank.py
+    ├── September-22_Digits_vs_Letters.py
+    ├── September-23_StringMirror.py
+    ├── September-24_PerfectSquare.py
+    ├── September-25_SecondLargest.py
+    ├── September-26_CaughtSpeeding.py
+    ├── September-27_SpamDetector.py
+    ├── September-28_csvparser.py
+    ├── September-29_Longest_word.py
+    └── September-30_PhoneNumberFormater.py
 ```
 
 </details>
@@ -55,6 +87,21 @@ FreeCodeCamp-Daily-Challenges/
   - [September 1 – Tribonacci Sequence](#september-1--tribonacci-sequence)
   - [September 3 – Pangram](#september-3--pangram)
   - [September 4 – Vowel Repeater](#september-4--vowel-repeater)
+  - [September 9 – Unique Characters](#september-9--unique-characters)
+  - [September 10 – Array Diff](#september-10--array-diff)
+  - [September 11 – Reverse Sentence](#september-11--reverse-sentence)
+  - [September 13 – Missing Numbers](#september-13--missing-numbers)
+  - [September 14 – Word Frequency](#september-14--word-frequency)
+  - [September 18 – Fill the Tank](#september-18--fill-the-tank)
+  - [September 22 – Digits vs Letters](#september-22--digits-vs-letters)
+  - [September 23 – String Mirror](#september-23--string-mirror)
+  - [September 24 – Perfect Square](#september-24--perfect-square)
+  - [September 25 – 2nd Largest](#september-25--2nd-largest)
+  - [September 26 – Caught Speeding](#september-26--caught-speeding)
+  - [September 27 – Spam Detector](#september-27--spam-detector)
+  - [September 28 – CSV Header Parser](#september-28--csv-header-parser)
+  - [September 29 – Longest Word](#september-29--longest-word)
+  - [September 30 – Phone Number Formatter](#september-30--phone-number-formatter)
 
 ## About
 
@@ -72,7 +119,7 @@ Each challenge includes a brief explanation of the approach used and why I chose
 
 | Category | Details |
 |---|---|
-| Challenges completed | 24 |
+| Challenges completed | 39 |
 | Challenge period | August–September 2025 |
 | Language | Python |
 | Status | In progress |
@@ -340,7 +387,7 @@ Generating the RGB values separately makes it easier to control which color domi
 
 ### September 1 – Tribonacci Sequence
 
-**File:** [`September-1_Tribonacci_Sequence.py`](September-2025/September-1_Tribonacci_Sequence.py)
+**File:** [`September-01_Tribonacci_Sequence.py`](September-2025/September-01_Tribonacci_Sequence.py)
 
 **Approach**
 
@@ -352,7 +399,7 @@ Using a list keeps the sequence together and makes the last three values easy to
 
 ### September 3 – Pangram
 
-**File:** [`September-3_Pangram.py`](September-2025/September-3_Pangram.py)
+**File:** [`September-03_Pangram.py`](September-2025/September-03_Pangram.py)
 
 **Approach**
 
@@ -364,7 +411,7 @@ Using sets removes duplicate letters, so only the letters themselves are compare
 
 ### September 4 – Vowel Repeater
 
-**File:** [`September-4_VowelRepeater.py`](September-2025/September-4_VowelRepeater.py)
+**File:** [`September-04_VowelRepeater.py`](September-2025/September-04_VowelRepeater.py)
 
 **Approach**
 
@@ -373,6 +420,186 @@ Loop through each character in the string while keeping a running count of the v
 **Why I Chose This Approach**
 
 A counter makes it easy to track how many times each vowel should be repeated. Multiplying a string by a number in Python is a simple way to build the repeated characters without an extra loop.
+
+### September 9 – Unique Characters
+
+**File:** [`September-09_AllUnique.py`](September-2025/September-09_AllUnique.py)
+
+**Approach**
+
+Loop through each character in the string and use `count()` to see how many times it appears. If any character appears more than once, return `False`. If the loop finishes without finding a repeat, return `True`.
+
+**Why I Chose This Approach**
+
+`count()` makes the check easy to read, and uppercase and lowercase letters are automatically treated as different characters, which is what the challenge asks for.
+
+### September 10 – Array Diff
+
+**File:** [`September-10_ArrayDiff.py`](September-2025/September-10_ArrayDiff.py)
+
+**Approach**
+
+Return an empty list straight away if both arrays contain the same values once sorted. Otherwise combine both arrays into one list, keep only the values that appear once in the combined list, and return them sorted alphabetically.
+
+**Why I Chose This Approach**
+
+Combining the arrays means a value found in both will appear more than once, so one `count()` check is enough to filter out the shared values.
+
+### September 11 – Reverse Sentence
+
+**File:** [`September-11_ReverseSentence.py`](September-2025/September-11_ReverseSentence.py)
+
+**Approach**
+
+Use `split()` with no arguments to break the sentence into words, which also ignores extra spaces. Add the words to a list, reverse the list with slicing (`[::-1]`), and join the words back together with a single space.
+
+**Why I Chose This Approach**
+
+`split()` already handles multiple spaces between words, and `join()` guarantees the result has exactly one space between each word.
+
+### September 13 – Missing Numbers
+
+**File:** [`September-13_MissingNumbers.py`](September-2025/September-13_MissingNumbers.py)
+
+**Approach**
+
+Turn the array into a set to remove duplicates, then find its smallest and largest values. Loop through every number in that range and add the ones that are not in the set to the result list.
+
+**Why I Chose This Approach**
+
+A set makes the membership check quick and removes duplicates automatically. Looping through the range produces the missing numbers already in ascending order.
+
+### September 14 – Word Frequency
+
+**File:** [`September-14_WordFrequency.py`](September-2025/September-14_WordFrequency.py)
+
+**Approach**
+
+Convert the paragraph to lowercase and split it into words. Strip commas, periods and exclamation marks from each word, then count how often each word appears using a dictionary. Sort the words by their counts from highest to lowest and return the first three.
+
+**Why I Chose This Approach**
+
+A dictionary is a natural way to keep a count for each word, and sorting by the stored counts makes it easy to pick the three most frequent.
+
+### September 18 – Fill the Tank
+
+**File:** [`September-18_FillTank.py`](September-2025/September-18_FillTank.py)
+
+**Approach**
+
+Calculate the cost of a full tank and the cost of the fuel already in the tank by multiplying each amount by the price per gallon. Subtract the two to get the cost of filling the rest, then format it as a dollar amount with two decimal places.
+
+**Why I Chose This Approach**
+
+Working out both costs separately keeps each step clear, and an f-string with `:.2f` handles the rounding and formatting in one go.
+
+### September 22 – Digits vs Letters
+
+**File:** [`September-22_Digits_vs_Letters.py`](September-2025/September-22_Digits_vs_Letters.py)
+
+**Approach**
+
+Use `filter()` with `str.isalpha` and `str.isdigit` to pull the letters and the digits out of the string. Compare how many of each there are and return `"letters"`, `"digits"` or `"tie"`.
+
+**Why I Chose This Approach**
+
+The built-in string methods already know what counts as a letter or a digit, so other characters are ignored without extra conditions.
+
+### September 23 – String Mirror
+
+**File:** [`September-23_StringMirror.py`](September-2025/September-23_StringMirror.py)
+
+**Approach**
+
+Remove every non-alphabetical character from both strings using `filter()` and `str.isalpha`. Reverse the first string with slicing and check whether it equals the second string.
+
+**Why I Chose This Approach**
+
+Cleaning both strings first means spaces and punctuation don't affect the result, and slicing makes the reversal a single step. Comparing case-sensitively keeps uppercase and lowercase letters distinct.
+
+### September 24 – Perfect Square
+
+**File:** [`September-24_PerfectSquare.py`](September-2025/September-24_PerfectSquare.py)
+
+**Approach**
+
+Return `True` straight away if the number is `0`. Otherwise loop through a list of integers, multiply each one by itself, and return `True` if the result matches the number. If none match, return `False`.
+
+**Why I Chose This Approach**
+
+Multiplying integers by themselves follows the definition of a perfect square directly, so the logic is easy to explain.
+
+### September 25 – 2nd Largest
+
+**File:** [`September-25_SecondLargest.py`](September-2025/September-25_SecondLargest.py)
+
+**Approach**
+
+Convert the array to a set and back to a list to remove duplicates, then find the largest value. Loop through the list again and keep track of the biggest number that is smaller than the largest one.
+
+**Why I Chose This Approach**
+
+Removing duplicates first makes sure the answer is the second largest distinct number, and a single loop avoids needing to sort the whole list.
+
+### September 26 – Caught Speeding
+
+**File:** [`September-26_CaughtSpeeding.py`](September-2025/September-26_CaughtSpeeding.py)
+
+**Approach**
+
+Collect every speed that is above the limit into a list. Add up how far over the limit each of those speeds is, then divide by the number of speeding vehicles to get the average. If nobody was speeding, return `[0, 0]`.
+
+**Why I Chose This Approach**
+
+Separating the speeding vehicles from the rest makes it simple to count them and to calculate the average amount over the limit.
+
+### September 27 – Spam Detector
+
+**File:** [`September-27_SpamDetector.py`](September-2025/September-27_SpamDetector.py)
+
+**Approach**
+
+Remove the formatting characters from the phone number and split it into the country code, area code and the two parts of the local number. Check each rule in turn: the country code, the area code range, whether the sum of the first three local digits appears in the last four, and whether any digit repeats four or more times in a row. Return `True` as soon as one rule matches, otherwise `False`.
+
+**Why I Chose This Approach**
+
+Breaking the number into its parts means each rule works on exactly the piece it needs. Returning early as soon as a rule matches keeps the logic easy to follow. For the repeated digits, checking whether a digit repeated four times appears in the number is a simple way to detect a run.
+
+### September 28 – CSV Header Parser
+
+**File:** [`September-28_csvparser.py`](September-2025/September-28_csvparser.py)
+
+**Approach**
+
+Split the line at each comma and use `strip()` on every heading to remove leading and trailing whitespace. A list comprehension builds the cleaned list in one line.
+
+**Why I Chose This Approach**
+
+Splitting on commas gives the headings directly, and a list comprehension is a short and readable way to clean each one.
+
+### September 29 – Longest Word
+
+**File:** [`September-29_Longest_word.py`](September-2025/September-29_Longest_word.py)
+
+**Approach**
+
+Remove the periods from the sentence and split it into words. Start with the first word as the longest, then loop through the rest and only replace it when a word is strictly longer.
+
+**Why I Chose This Approach**
+
+Only replacing the longest word when a longer one appears means that in a tie the first word is kept, as the challenge requires.
+
+### September 30 – Phone Number Formatter
+
+**File:** [`September-30_PhoneNumberFormater.py`](September-2025/September-30_PhoneNumberFormater.py)
+
+**Approach**
+
+Convert the number to a string and build the formatted result in parts using its digit positions: the country code with a `+`, the area code inside parentheses, and the local number with a hyphen. Join the parts together to get `+D (DDD) DDD-DDDD`.
+
+**Why I Chose This Approach**
+
+Building each section separately makes it clear which digits go where and keeps the format easy to check.
 
 </details>
 
