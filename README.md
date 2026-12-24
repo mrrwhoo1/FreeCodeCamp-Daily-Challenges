@@ -38,12 +38,19 @@ FreeCodeCamp-Daily-Challenges/
     ├── September-01_Tribonacci_Sequence.py
     ├── September-03_Pangram.py
     ├── September-04_VowelRepeater.py
+    ├── September-08_AcronymBuilder.py
     ├── September-09_AllUnique.py
     ├── September-10_ArrayDiff.py
     ├── September-11_ReverseSentence.py
+    ├── September-12_ScreenTime.py
     ├── September-13_MissingNumbers.py
     ├── September-14_WordFrequency.py
+    ├── September-15_ThermostatAdjuster.py
+    ├── September-16_SentenceCapitalizer.py
     ├── September-18_FillTank.py
+    ├── September-19_PhotoStorage.py
+    ├── September-20_FileStorage.py
+    ├── September-21_VideoStorage.py
     ├── September-22_Digits_vs_Letters.py
     ├── September-23_StringMirror.py
     ├── September-24_PerfectSquare.py
@@ -63,45 +70,59 @@ FreeCodeCamp-Daily-Challenges/
 - [Approach](#approach)
 - [Progress](#progress)
 - [Completed Challenges](#completed-challenges)
-  - [August 11 – Vowel Balance](#august-11--vowel-balance)
-  - [August 12 – Base Check](#august-12--base-check)
-  - [August 13 – Fibonacci Sequence](#august-13--fibonacci-sequence)
-  - [August 14 – SPACE JAM](#august-14--space-jam)
-  - [August 15 – Jbelmud Text](#august-15--jbelmud-text)
-  - [August 16 – Anagram Checker](#august-16--anagram-checker)
-  - [August 17 – Targeted Sum](#august-17--targeted-sum)
-  - [August 18 – Factorializer](#august-18--factorializer)
-  - [August 19 – Sum of Squares](#august-19--sum-of-squares)
-  - [August 20 – 3 Strikes](#august-20--3-strikes)
-  - [August 21 – Mile Pace](#august-21--mile-pace)
-  - [August 22 – Message Decoder](#august-22--message-decoder)
-  - [August 23 – Unnatural Prime](#august-23--unnatural-prime)
-  - [August 24 – Character Battle](#august-24--character-battle)
-  - [August 25 – Reverse Parentheses](#august-25--reverse-parentheses)
-  - [August 26 – Camel Case](#august-26--camel-case)
-  - [August 27 – Order of Operations](#august-27--order-of-operations)
-  - [August 28 – Second Best](#august-28--second-best)
-  - [August 29 – Candlelight](#august-29--candlelight)
-  - [August 30 – Array Duplicates](#august-30--array-duplicates)
-  - [August 31 – Hex Generator](#august-31--hex-generator)
-  - [September 1 – Tribonacci Sequence](#september-1--tribonacci-sequence)
-  - [September 3 – Pangram](#september-3--pangram)
-  - [September 4 – Vowel Repeater](#september-4--vowel-repeater)
-  - [September 9 – Unique Characters](#september-9--unique-characters)
-  - [September 10 – Array Diff](#september-10--array-diff)
-  - [September 11 – Reverse Sentence](#september-11--reverse-sentence)
-  - [September 13 – Missing Numbers](#september-13--missing-numbers)
-  - [September 14 – Word Frequency](#september-14--word-frequency)
-  - [September 18 – Fill the Tank](#september-18--fill-the-tank)
-  - [September 22 – Digits vs Letters](#september-22--digits-vs-letters)
-  - [September 23 – String Mirror](#september-23--string-mirror)
-  - [September 24 – Perfect Square](#september-24--perfect-square)
-  - [September 25 – 2nd Largest](#september-25--2nd-largest)
-  - [September 26 – Caught Speeding](#september-26--caught-speeding)
-  - [September 27 – Spam Detector](#september-27--spam-detector)
-  - [September 28 – CSV Header Parser](#september-28--csv-header-parser)
-  - [September 29 – Longest Word](#september-29--longest-word)
-  - [September 30 – Phone Number Formatter](#september-30--phone-number-formatter)
+- [License](#license)
+
+<details>
+<summary><b>Jump to a completed challenge (46)</b></summary>
+
+- [August 11 – Vowel Balance](#august-11--vowel-balance)
+- [August 12 – Base Check](#august-12--base-check)
+- [August 13 – Fibonacci Sequence](#august-13--fibonacci-sequence)
+- [August 14 – SPACE JAM](#august-14--space-jam)
+- [August 15 – Jbelmud Text](#august-15--jbelmud-text)
+- [August 16 – Anagram Checker](#august-16--anagram-checker)
+- [August 17 – Targeted Sum](#august-17--targeted-sum)
+- [August 18 – Factorializer](#august-18--factorializer)
+- [August 19 – Sum of Squares](#august-19--sum-of-squares)
+- [August 20 – 3 Strikes](#august-20--3-strikes)
+- [August 21 – Mile Pace](#august-21--mile-pace)
+- [August 22 – Message Decoder](#august-22--message-decoder)
+- [August 23 – Unnatural Prime](#august-23--unnatural-prime)
+- [August 24 – Character Battle](#august-24--character-battle)
+- [August 25 – Reverse Parentheses](#august-25--reverse-parentheses)
+- [August 26 – Camel Case](#august-26--camel-case)
+- [August 27 – Order of Operations](#august-27--order-of-operations)
+- [August 28 – Second Best](#august-28--second-best)
+- [August 29 – Candlelight](#august-29--candlelight)
+- [August 30 – Array Duplicates](#august-30--array-duplicates)
+- [August 31 – Hex Generator](#august-31--hex-generator)
+- [September 1 – Tribonacci Sequence](#september-1--tribonacci-sequence)
+- [September 3 – Pangram](#september-3--pangram)
+- [September 4 – Vowel Repeater](#september-4--vowel-repeater)
+- [September 8 – Acronym Builder](#september-8--acronym-builder)
+- [September 9 – Unique Characters](#september-9--unique-characters)
+- [September 10 – Array Diff](#september-10--array-diff)
+- [September 11 – Reverse Sentence](#september-11--reverse-sentence)
+- [September 12 – Screen Time](#september-12--screen-time)
+- [September 13 – Missing Numbers](#september-13--missing-numbers)
+- [September 14 – Word Frequency](#september-14--word-frequency)
+- [September 15 – Thermostat Adjuster](#september-15--thermostat-adjuster)
+- [September 16 – Sentence Capitalizer](#september-16--sentence-capitalizer)
+- [September 18 – Fill the Tank](#september-18--fill-the-tank)
+- [September 19 – Photo Storage](#september-19--photo-storage)
+- [September 20 – File Storage](#september-20--file-storage)
+- [September 21 – Video Storage](#september-21--video-storage)
+- [September 22 – Digits vs Letters](#september-22--digits-vs-letters)
+- [September 23 – String Mirror](#september-23--string-mirror)
+- [September 24 – Perfect Square](#september-24--perfect-square)
+- [September 25 – 2nd Largest](#september-25--2nd-largest)
+- [September 26 – Caught Speeding](#september-26--caught-speeding)
+- [September 27 – Spam Detector](#september-27--spam-detector)
+- [September 28 – CSV Header Parser](#september-28--csv-header-parser)
+- [September 29 – Longest Word](#september-29--longest-word)
+- [September 30 – Phone Number Formatter](#september-30--phone-number-formatter)
+
+</details>
 
 ## About
 
@@ -119,23 +140,25 @@ Each challenge includes a brief explanation of the approach used and why I chose
 
 | Category | Details |
 |---|---|
-| Challenges completed | 39 |
+| Challenges completed | 46 |
 | Challenge period | August–September 2025 |
 | Language | Python |
 | Status | In progress |
+
+> **Tip:** The [Completed Challenges](#completed-challenges) section and each individual solution are collapsed into clickable dropdowns, so you can reach the end of this README without scrolling through every challenge.
 
 ---
 
 ## Completed Challenges
 
 <details>
-<summary><b>Click to expand all completed challenges</b></summary>
+<summary><b>Click to expand all completed challenges (46)</b></summary>
 
-<br>
+Each challenge below has its own dropdown for the approach and reasoning.
 
-### August 11 – Vowel Balance
-
-**File:** [`August-11_VowelBalance.py`](August-2025/August-11_VowelBalance.py)
+<a id="august-11--vowel-balance" name="august-11--vowel-balance"></a>
+<details>
+<summary><b>August 11 – Vowel Balance</b> — [`August-11_VowelBalance.py`](August-2025/August-11_VowelBalance.py)</summary>
 
 **Approach**
 
@@ -145,9 +168,11 @@ Convert the string to lowercase and divide it into two halves. Count the vowels 
 
 Splitting the string makes it easier to compare both sides independently. Dictionaries provide a straightforward way to keep track of vowel counts.
 
-### August 12 – Base Check
+</details>
 
-**File:** [`August-12_BaseCheck.py`](August-2025/August-12_BaseCheck.py)
+<a id="august-12--base-check" name="august-12--base-check"></a>
+<details>
+<summary><b>August 12 – Base Check</b> — [`August-12_BaseCheck.py`](August-2025/August-12_BaseCheck.py)</summary>
 
 **Approach**
 
@@ -157,9 +182,11 @@ Create collections containing digits and letters, then use the requested base to
 
 Using a collection of valid characters makes validation simple and avoids separate conditions for every possible base.
 
-### August 13 – Fibonacci Sequence
+</details>
 
-**File:** [`August-13_FibonacciSequence.py`](August-2025/August-13_FibonacciSequence.py)
+<a id="august-13--fibonacci-sequence" name="august-13--fibonacci-sequence"></a>
+<details>
+<summary><b>August 13 – Fibonacci Sequence</b> — [`August-13_FibonacciSequence.py`](August-2025/August-13_FibonacciSequence.py)</summary>
 
 **Approach**
 
@@ -169,9 +196,11 @@ Start with the initial Fibonacci numbers and repeatedly append the sum of the la
 
 A list makes it easy to access the previous two numbers and build the sequence one value at a time.
 
-### August 14 – SPACE JAM
+</details>
 
-**File:** [`August-14_SPACEJAM.py`](August-2025/August-14_SPACEJAM.py)
+<a id="august-14--space-jam" name="august-14--space-jam"></a>
+<details>
+<summary><b>August 14 – SPACE JAM</b> — [`August-14_SPACEJAM.py`](August-2025/August-14_SPACEJAM.py)</summary>
 
 **Approach**
 
@@ -181,9 +210,11 @@ Remove spaces from the original string, convert the remaining characters to uppe
 
 Python's string methods make this transformation straightforward without manually constructing the result character by character.
 
-### August 15 – Jbelmud Text
+</details>
 
-**File:** [`August-15_jbelmuText.py`](August-2025/August-15_jbelmuText.py)
+<a id="august-15--jbelmud-text" name="august-15--jbelmud-text"></a>
+<details>
+<summary><b>August 15 – Jbelmud Text</b> — [`August-15_jbelmuText.py`](August-2025/August-15_jbelmuText.py)</summary>
 
 **Approach**
 
@@ -193,9 +224,11 @@ Split the text into individual words. Keep the first and last characters of each
 
 Working with individual words makes it easier to manipulate their middle characters without changing their outer characters.
 
-### August 16 – Anagram Checker
+</details>
 
-**File:** [`August-16_AnagramChecker.py`](August-2025/August-16_AnagramChecker.py)
+<a id="august-16--anagram-checker" name="august-16--anagram-checker"></a>
+<details>
+<summary><b>August 16 – Anagram Checker</b> — [`August-16_AnagramChecker.py`](August-2025/August-16_AnagramChecker.py)</summary>
 
 **Approach**
 
@@ -205,9 +238,11 @@ Remove spaces and convert both strings to lowercase. Sort the characters in each
 
 Sorting places the same characters in the same order when two strings are anagrams, making comparison simple.
 
-### August 17 – Targeted Sum
+</details>
 
-**File:** [`August-17_TargetedSum.py`](August-2025/August-17_TargetedSum.py)
+<a id="august-17--targeted-sum" name="august-17--targeted-sum"></a>
+<details>
+<summary><b>August 17 – Targeted Sum</b> — [`August-17_TargetedSum.py`](August-2025/August-17_TargetedSum.py)</summary>
 
 **Approach**
 
@@ -217,9 +252,11 @@ Use a dictionary to store numbers already visited alongside their indexes. For e
 
 A dictionary allows previously encountered numbers to be looked up efficiently without repeatedly checking every possible pair.
 
-### August 18 – Factorializer
+</details>
 
-**File:** [`August-18_Factorializer.py`](August-2025/August-18_Factorializer.py)
+<a id="august-18--factorializer" name="august-18--factorializer"></a>
+<details>
+<summary><b>August 18 – Factorializer</b> — [`August-18_Factorializer.py`](August-2025/August-18_Factorializer.py)</summary>
 
 **Approach**
 
@@ -229,9 +266,11 @@ Start with a result variable initialized to `1`. Loop through the required numbe
 
 A simple loop makes the factorial calculation easy to follow and avoids unnecessary complexity.
 
-### August 19 – Sum of Squares
+</details>
 
-**File:** [`August-19_SumSquares.py`](August-2025/August-19_SumSquares.py)
+<a id="august-19--sum-of-squares" name="august-19--sum-of-squares"></a>
+<details>
+<summary><b>August 19 – Sum of Squares</b> — [`August-19_SumSquares.py`](August-2025/August-19_SumSquares.py)</summary>
 
 **Approach**
 
@@ -241,9 +280,11 @@ Create a list containing the square of each number. Then loop through that list 
 
 Separating the squaring and addition steps makes the process easier to understand and follow.
 
-### August 20 – 3 Strikes
+</details>
 
-**File:** [`August-20_3Strikes.py`](August-2025/August-20_3Strikes.py)
+<a id="august-20--3-strikes" name="august-20--3-strikes"></a>
+<details>
+<summary><b>August 20 – 3 Strikes</b> — [`August-20_3Strikes.py`](August-2025/August-20_3Strikes.py)</summary>
 
 **Approach**
 
@@ -253,9 +294,11 @@ Loop through the required range of numbers, square each number, and convert the 
 
 Converting the squared number to a string allows checking for a particular digit using a simple membership test.
 
-### August 21 – Mile Pace
+</details>
 
-**File:** [`August-21_MilePace.py`](August-2025/August-21_MilePace.py)
+<a id="august-21--mile-pace" name="august-21--mile-pace"></a>
+<details>
+<summary><b>August 21 – Mile Pace</b> — [`August-21_MilePace.py`](August-2025/August-21_MilePace.py)</summary>
 
 **Approach**
 
@@ -265,9 +308,11 @@ Separate the minutes and seconds, convert the pace into total seconds, and divid
 
 Performing the calculation in seconds avoids complications when dividing minutes and seconds separately.
 
-### August 22 – Message Decoder
+</details>
 
-**File:** [`August-22_MessageDecoder.py`](August-2025/August-22_MessageDecoder.py)
+<a id="august-22--message-decoder" name="august-22--message-decoder"></a>
+<details>
+<summary><b>August 22 – Message Decoder</b> — [`August-22_MessageDecoder.py`](August-2025/August-22_MessageDecoder.py)</summary>
 
 **Approach**
 
@@ -277,9 +322,11 @@ Loop through each character in the message. Use `ord()` and `chr()` to shift alp
 
 Working with character codes makes it possible to shift letters mathematically without creating a separate lookup table.
 
-### August 23 – Unnatural Prime
+</details>
 
-**File:** [`August-23_UnaturalPrime.py`](August-2025/August-23_UnaturalPrime.py)
+<a id="august-23--unnatural-prime" name="august-23--unnatural-prime"></a>
+<details>
+<summary><b>August 23 – Unnatural Prime</b> — [`August-23_UnaturalPrime.py`](August-2025/August-23_UnaturalPrime.py)</summary>
 
 **Approach**
 
@@ -289,9 +336,11 @@ Convert negative numbers to their positive equivalents, then reject values small
 
 Checking divisibility is a direct way to determine whether a number has factors other than 1 and itself.
 
-### August 24 – Character Battle
+</details>
 
-**File:** [`August-24_CharacterBattle.py`](August-2025/August-24_CharacterBattle.py)
+<a id="august-24--character-battle" name="august-24--character-battle"></a>
+<details>
+<summary><b>August 24 – Character Battle</b> — [`August-24_CharacterBattle.py`](August-2025/August-24_CharacterBattle.py)</summary>
 
 **Approach**
 
@@ -301,9 +350,11 @@ Create a dictionary assigning strength values to lowercase letters, uppercase le
 
 A dictionary keeps the character strength values organized, while `zip()` makes it easy to compare corresponding characters without manually managing indexes.
 
-### August 25 – Reverse Parentheses
+</details>
 
-**File:** [`August-25_ReverseParenthesis.py`](August-2025/August-25_ReverseParenthesis.py)
+<a id="august-25--reverse-parentheses" name="august-25--reverse-parentheses"></a>
+<details>
+<summary><b>August 25 – Reverse Parentheses</b> — [`August-25_ReverseParenthesis.py`](August-2025/August-25_ReverseParenthesis.py)</summary>
 
 **Approach**
 
@@ -313,9 +364,11 @@ Use a `while` loop to process the string until no opening parentheses remain. Us
 
 Processing the innermost parentheses first makes nested parentheses easier to handle. String slicing also provides a simple way to reverse the selected section.
 
-### August 26 – Camel Case
+</details>
 
-**File:** [`August-26_CamelCase.py`](August-2025/August-26_CamelCase.py)
+<a id="august-26--camel-case" name="august-26--camel-case"></a>
+<details>
+<summary><b>August 26 – Camel Case</b> — [`August-26_CamelCase.py`](August-2025/August-26_CamelCase.py)</summary>
 
 **Approach**
 
@@ -325,9 +378,11 @@ Replace hyphens and underscores with spaces, then split the string into words. C
 
 Breaking the string into words makes it easier to apply different capitalization rules to the first word and the remaining words.
 
-### August 27 – Order of Operations
+</details>
 
-**File:** [`August-27_UnorderOfOperations.py`](August-2025/August-27_UnorderOfOperations.py)
+<a id="august-27--order-of-operations" name="august-27--order-of-operations"></a>
+<details>
+<summary><b>August 27 – Order of Operations</b> — [`August-27_UnorderOfOperations.py`](August-2025/August-27_UnorderOfOperations.py)</summary>
 
 **Approach**
 
@@ -337,9 +392,11 @@ Start with the first number as the running total. Process the remaining numbers 
 
 A running total allows each operation to build on the previous result without needing separate calculations for every operator.
 
-### August 28 – Second Best
+</details>
 
-**File:** [`August-28_SecondBest.py`](August-2025/August-28_SecondBest.py)
+<a id="august-28--second-best" name="august-28--second-best"></a>
+<details>
+<summary><b>August 28 – Second Best</b> — [`August-28_SecondBest.py`](August-2025/August-28_SecondBest.py)</summary>
 
 **Approach**
 
@@ -349,9 +406,11 @@ Remove duplicate laptop prices using `set()` and sort the remaining values. Find
 
 Using a set removes duplicate prices, while sorting makes it easier to identify the highest and second-highest values.
 
-### August 29 – Candlelight
+</details>
 
-**File:** [`August-29_CandleLight.py`](August-2025/August-29_CandleLight.py)
+<a id="august-29--candlelight" name="august-29--candlelight"></a>
+<details>
+<summary><b>August 29 – Candlelight</b> — [`August-29_CandleLight.py`](August-2025/August-29_CandleLight.py)</summary>
 
 **Approach**
 
@@ -361,9 +420,11 @@ Keep track of the total number of candles burned and the number of leftover cand
 
 A loop naturally represents the recycling process because each batch of new candles can be burned to produce more leftovers.
 
-### August 30 – Array Duplicates
+</details>
 
-**File:** [`August-30_ArrayDuplicates.py`](August-2025/August-30_ArrayDuplicates.py)
+<a id="august-30--array-duplicates" name="august-30--array-duplicates"></a>
+<details>
+<summary><b>August 30 – Array Duplicates</b> — [`August-30_ArrayDuplicates.py`](August-2025/August-30_ArrayDuplicates.py)</summary>
 
 **Approach**
 
@@ -373,9 +434,11 @@ Create a set of unique values from the original array. Loop through those values
 
 Using a set prevents checking the same value multiple times, while `count()` makes it easy to identify repeated elements.
 
-### August 31 – Hex Generator
+</details>
 
-**File:** [`August-31_HexGenerator.py`](August-2025/August-31_HexGenerator.py)
+<a id="august-31--hex-generator" name="august-31--hex-generator"></a>
+<details>
+<summary><b>August 31 – Hex Generator</b> — [`August-31_HexGenerator.py`](August-2025/August-31_HexGenerator.py)</summary>
 
 **Approach**
 
@@ -385,9 +448,11 @@ Validate the requested dominant color (`red`, `green`, or `blue`). Generate a ra
 
 Generating the RGB values separately makes it easier to control which color dominates. Python's hexadecimal formatting handles the conversion and ensures each channel occupies exactly two characters.
 
-### September 1 – Tribonacci Sequence
+</details>
 
-**File:** [`September-01_Tribonacci_Sequence.py`](September-2025/September-01_Tribonacci_Sequence.py)
+<a id="september-1--tribonacci-sequence" name="september-1--tribonacci-sequence"></a>
+<details>
+<summary><b>September 1 – Tribonacci Sequence</b> — [`September-01_Tribonacci_Sequence.py`](September-2025/September-01_Tribonacci_Sequence.py)</summary>
 
 **Approach**
 
@@ -397,9 +462,11 @@ Copy the starting sequence so the original list isn't modified. Handle requested
 
 Using a list keeps the sequence together and makes the last three values easy to access. The loop extends the sequence until it reaches the required length.
 
-### September 3 – Pangram
+</details>
 
-**File:** [`September-03_Pangram.py`](September-2025/September-03_Pangram.py)
+<a id="september-3--pangram" name="september-3--pangram"></a>
+<details>
+<summary><b>September 3 – Pangram</b> — [`September-03_Pangram.py`](September-2025/September-03_Pangram.py)</summary>
 
 **Approach**
 
@@ -409,9 +476,11 @@ Convert both the sentence and the given letters to lowercase, then remove spaces
 
 Using sets removes duplicate letters, so only the letters themselves are compared and not how many times they appear. Sorting puts both collections in the same order, which makes the comparison simple.
 
-### September 4 – Vowel Repeater
+</details>
 
-**File:** [`September-04_VowelRepeater.py`](September-2025/September-04_VowelRepeater.py)
+<a id="september-4--vowel-repeater" name="september-4--vowel-repeater"></a>
+<details>
+<summary><b>September 4 – Vowel Repeater</b> — [`September-04_VowelRepeater.py`](September-2025/September-04_VowelRepeater.py)</summary>
 
 **Approach**
 
@@ -421,9 +490,25 @@ Loop through each character in the string while keeping a running count of the v
 
 A counter makes it easy to track how many times each vowel should be repeated. Multiplying a string by a number in Python is a simple way to build the repeated characters without an extra loop.
 
-### September 9 – Unique Characters
+</details>
 
-**File:** [`September-09_AllUnique.py`](September-2025/September-09_AllUnique.py)
+<a id="september-8--acronym-builder" name="september-8--acronym-builder"></a>
+<details>
+<summary><b>September 8 – Acronym Builder</b> — [`September-08_AcronymBuilder.py`](September-2025/September-08_AcronymBuilder.py)</summary>
+
+**Approach**
+
+Split the string into words and check each word in lowercase against a list of words to ignore (`a`, `for`, `an`, `and`, `by`, `of`), skipping them unless the word is the first word of the string. Take the first character of each remaining word, uppercase it, and join the characters together into one acronym with no spaces.
+
+**Why I Chose This Approach**
+
+Lowercasing only for the ignore check handles capitalized versions of those words, while comparing against the original first word makes sure the opening word is never skipped. Collecting the initials in a list and joining them at the end keeps the words in their original order.
+
+</details>
+
+<a id="september-9--unique-characters" name="september-9--unique-characters"></a>
+<details>
+<summary><b>September 9 – Unique Characters</b> — [`September-09_AllUnique.py`](September-2025/September-09_AllUnique.py)</summary>
 
 **Approach**
 
@@ -433,9 +518,11 @@ Loop through each character in the string and use `count()` to see how many time
 
 `count()` makes the check easy to read, and uppercase and lowercase letters are automatically treated as different characters, which is what the challenge asks for.
 
-### September 10 – Array Diff
+</details>
 
-**File:** [`September-10_ArrayDiff.py`](September-2025/September-10_ArrayDiff.py)
+<a id="september-10--array-diff" name="september-10--array-diff"></a>
+<details>
+<summary><b>September 10 – Array Diff</b> — [`September-10_ArrayDiff.py`](September-2025/September-10_ArrayDiff.py)</summary>
 
 **Approach**
 
@@ -445,9 +532,11 @@ Return an empty list straight away if both arrays contain the same values once s
 
 Combining the arrays means a value found in both will appear more than once, so one `count()` check is enough to filter out the shared values.
 
-### September 11 – Reverse Sentence
+</details>
 
-**File:** [`September-11_ReverseSentence.py`](September-2025/September-11_ReverseSentence.py)
+<a id="september-11--reverse-sentence" name="september-11--reverse-sentence"></a>
+<details>
+<summary><b>September 11 – Reverse Sentence</b> — [`September-11_ReverseSentence.py`](September-2025/September-11_ReverseSentence.py)</summary>
 
 **Approach**
 
@@ -457,9 +546,25 @@ Use `split()` with no arguments to break the sentence into words, which also ign
 
 `split()` already handles multiple spaces between words, and `join()` guarantees the result has exactly one space between each word.
 
-### September 13 – Missing Numbers
+</details>
 
-**File:** [`September-13_MissingNumbers.py`](September-2025/September-13_MissingNumbers.py)
+<a id="september-12--screen-time" name="september-12--screen-time"></a>
+<details>
+<summary><b>September 12 – Screen Time</b> — [`September-12_ScreenTime.py`](September-2025/September-12_ScreenTime.py)</summary>
+
+**Approach**
+
+Check the three rules in order: first see whether the maximum daily value is at least 10, then loop over every group of three consecutive days to check whether their average is at least 8, and finally check whether the average across all seven days is at least 6. Return `True` as soon as a rule is met, otherwise `False`.
+
+**Why I Chose This Approach**
+
+Checking the single-day rule first and returning early avoids extra work when a clear violation is found. Looping by index makes each three-day window straightforward to read, and dividing the total by the number of days keeps the weekly check concise.
+
+</details>
+
+<a id="september-13--missing-numbers" name="september-13--missing-numbers"></a>
+<details>
+<summary><b>September 13 – Missing Numbers</b> — [`September-13_MissingNumbers.py`](September-2025/September-13_MissingNumbers.py)</summary>
 
 **Approach**
 
@@ -469,9 +574,11 @@ Turn the array into a set to remove duplicates, then find its smallest and large
 
 A set makes the membership check quick and removes duplicates automatically. Looping through the range produces the missing numbers already in ascending order.
 
-### September 14 – Word Frequency
+</details>
 
-**File:** [`September-14_WordFrequency.py`](September-2025/September-14_WordFrequency.py)
+<a id="september-14--word-frequency" name="september-14--word-frequency"></a>
+<details>
+<summary><b>September 14 – Word Frequency</b> — [`September-14_WordFrequency.py`](September-2025/September-14_WordFrequency.py)</summary>
 
 **Approach**
 
@@ -481,9 +588,39 @@ Convert the paragraph to lowercase and split it into words. Strip commas, period
 
 A dictionary is a natural way to keep a count for each word, and sorting by the stored counts makes it easy to pick the three most frequent.
 
-### September 18 – Fill the Tank
+</details>
 
-**File:** [`September-18_FillTank.py`](September-2025/September-18_FillTank.py)
+<a id="september-15--thermostat-adjuster" name="september-15--thermostat-adjuster"></a>
+<details>
+<summary><b>September 15 – Thermostat Adjuster</b> — [`September-15_ThermostatAdjuster.py`](September-2025/September-15_ThermostatAdjuster.py)</summary>
+
+**Approach**
+
+Compare the current temperature with the target using simple `if` checks: return `"heat"` when it is below the target, `"cool"` when it is above the target, and `"hold"` when the two are equal.
+
+**Why I Chose This Approach**
+
+The three possible outcomes map directly to the three comparison cases, so plain conditionals are clearer than any lookup or arithmetic.
+
+</details>
+
+<a id="september-16--sentence-capitalizer" name="september-16--sentence-capitalizer"></a>
+<details>
+<summary><b>September 16 – Sentence Capitalizer</b> — [`September-16_SentenceCapitalizer.py`](September-2025/September-16_SentenceCapitalizer.py)</summary>
+
+**Approach**
+
+Uppercase the first character of the paragraph, then walk through the remaining characters while tracking the previous two. Capitalize a character when the two previous characters are a period followed by a space, or when the immediately previous character is sentence-ending punctuation (`.`, `!`, or `?`). Leave every other character unchanged.
+
+**Why I Chose This Approach**
+
+Looking back two characters handles sentences separated by a period and a space, while looking back one character handles repeated or directly adjacent `!` and `?` endings. Building the result as we go preserves all the original characters apart from the ones that need capitalizing.
+
+</details>
+
+<a id="september-18--fill-the-tank" name="september-18--fill-the-tank"></a>
+<details>
+<summary><b>September 18 – Fill the Tank</b> — [`September-18_FillTank.py`](September-2025/September-18_FillTank.py)</summary>
 
 **Approach**
 
@@ -493,9 +630,53 @@ Calculate the cost of a full tank and the cost of the fuel already in the tank b
 
 Working out both costs separately keeps each step clear, and an f-string with `:.2f` handles the rounding and formatting in one go.
 
-### September 22 – Digits vs Letters
+</details>
 
-**File:** [`September-22_Digits_vs_Letters.py`](September-2025/September-22_Digits_vs_Letters.py)
+<a id="september-19--photo-storage" name="september-19--photo-storage"></a>
+<details>
+<summary><b>September 19 – Photo Storage</b> — [`September-19_PhotoStorage.py`](September-2025/September-19_PhotoStorage.py)</summary>
+
+**Approach**
+
+Convert both sizes to bytes using decimal units (`1 MB = 1,000,000 B` and `1 GB = 1,000,000,000 B`), divide the drive size by the photo size, and convert the result to an integer to drop any partial photo.
+
+**Why I Chose This Approach**
+
+Working in a single unit makes the division straightforward, and `int()` truncates the decimal part so that only whole photos are counted.
+
+</details>
+
+<a id="september-20--file-storage" name="september-20--file-storage"></a>
+<details>
+<summary><b>September 20 – File Storage</b> — [`September-20_FileStorage.py`](September-2025/September-20_FileStorage.py)</summary>
+
+**Approach**
+
+Use a dictionary mapping `"B"`, `"KB"`, and `"MB"` to their byte equivalents, multiply the file size by the matching value, and divide the drive capacity in bytes (`drive_size_gb * 1,000,000,000`) by that size. Convert the result to `int()` to return the number of whole files.
+
+**Why I Chose This Approach**
+
+A dictionary replaces separate conversion branches for each unit, and converting both sizes to bytes means one division works for every unit.
+
+</details>
+
+<a id="september-21--video-storage" name="september-21--video-storage"></a>
+<details>
+<summary><b>September 21 – Video Storage</b> — [`September-21_VideoStorage.py`](September-2025/September-21_VideoStorage.py)</summary>
+
+**Approach**
+
+Store byte equivalents for `"B"`, `"KB"`, `"MB"`, `"GB"`, and `"TB"` in a dictionary. Validate the video unit (`B`, `KB`, `MB`, or `GB`) and the drive unit (`GB` or `TB`), returning `"Invalid video unit"` or `"Invalid drive unit"` when either is unsupported. Convert both sizes to bytes, divide, and truncate with `int()` to count whole videos.
+
+**Why I Chose This Approach**
+
+Keeping all unit conversions in one dictionary makes the two calculations consistent, and checking each unit before converting gives a specific error message for the invalid input.
+
+</details>
+
+<a id="september-22--digits-vs-letters" name="september-22--digits-vs-letters"></a>
+<details>
+<summary><b>September 22 – Digits vs Letters</b> — [`September-22_Digits_vs_Letters.py`](September-2025/September-22_Digits_vs_Letters.py)</summary>
 
 **Approach**
 
@@ -505,9 +686,11 @@ Use `filter()` with `str.isalpha` and `str.isdigit` to pull the letters and the 
 
 The built-in string methods already know what counts as a letter or a digit, so other characters are ignored without extra conditions.
 
-### September 23 – String Mirror
+</details>
 
-**File:** [`September-23_StringMirror.py`](September-2025/September-23_StringMirror.py)
+<a id="september-23--string-mirror" name="september-23--string-mirror"></a>
+<details>
+<summary><b>September 23 – String Mirror</b> — [`September-23_StringMirror.py`](September-2025/September-23_StringMirror.py)</summary>
 
 **Approach**
 
@@ -517,9 +700,11 @@ Remove every non-alphabetical character from both strings using `filter()` and `
 
 Cleaning both strings first means spaces and punctuation don't affect the result, and slicing makes the reversal a single step. Comparing case-sensitively keeps uppercase and lowercase letters distinct.
 
-### September 24 – Perfect Square
+</details>
 
-**File:** [`September-24_PerfectSquare.py`](September-2025/September-24_PerfectSquare.py)
+<a id="september-24--perfect-square" name="september-24--perfect-square"></a>
+<details>
+<summary><b>September 24 – Perfect Square</b> — [`September-24_PerfectSquare.py`](September-2025/September-24_PerfectSquare.py)</summary>
 
 **Approach**
 
@@ -529,9 +714,11 @@ Return `True` straight away if the number is `0`. Otherwise loop through a list 
 
 Multiplying integers by themselves follows the definition of a perfect square directly, so the logic is easy to explain.
 
-### September 25 – 2nd Largest
+</details>
 
-**File:** [`September-25_SecondLargest.py`](September-2025/September-25_SecondLargest.py)
+<a id="september-25--2nd-largest" name="september-25--2nd-largest"></a>
+<details>
+<summary><b>September 25 – 2nd Largest</b> — [`September-25_SecondLargest.py`](September-2025/September-25_SecondLargest.py)</summary>
 
 **Approach**
 
@@ -541,9 +728,11 @@ Convert the array to a set and back to a list to remove duplicates, then find th
 
 Removing duplicates first makes sure the answer is the second largest distinct number, and a single loop avoids needing to sort the whole list.
 
-### September 26 – Caught Speeding
+</details>
 
-**File:** [`September-26_CaughtSpeeding.py`](September-2025/September-26_CaughtSpeeding.py)
+<a id="september-26--caught-speeding" name="september-26--caught-speeding"></a>
+<details>
+<summary><b>September 26 – Caught Speeding</b> — [`September-26_CaughtSpeeding.py`](September-2025/September-26_CaughtSpeeding.py)</summary>
 
 **Approach**
 
@@ -553,9 +742,11 @@ Collect every speed that is above the limit into a list. Add up how far over the
 
 Separating the speeding vehicles from the rest makes it simple to count them and to calculate the average amount over the limit.
 
-### September 27 – Spam Detector
+</details>
 
-**File:** [`September-27_SpamDetector.py`](September-2025/September-27_SpamDetector.py)
+<a id="september-27--spam-detector" name="september-27--spam-detector"></a>
+<details>
+<summary><b>September 27 – Spam Detector</b> — [`September-27_SpamDetector.py`](September-2025/September-27_SpamDetector.py)</summary>
 
 **Approach**
 
@@ -565,9 +756,11 @@ Remove the formatting characters from the phone number and split it into the cou
 
 Breaking the number into its parts means each rule works on exactly the piece it needs. Returning early as soon as a rule matches keeps the logic easy to follow. For the repeated digits, checking whether a digit repeated four times appears in the number is a simple way to detect a run.
 
-### September 28 – CSV Header Parser
+</details>
 
-**File:** [`September-28_csvparser.py`](September-2025/September-28_csvparser.py)
+<a id="september-28--csv-header-parser" name="september-28--csv-header-parser"></a>
+<details>
+<summary><b>September 28 – CSV Header Parser</b> — [`September-28_csvparser.py`](September-2025/September-28_csvparser.py)</summary>
 
 **Approach**
 
@@ -577,9 +770,11 @@ Split the line at each comma and use `strip()` on every heading to remove leadin
 
 Splitting on commas gives the headings directly, and a list comprehension is a short and readable way to clean each one.
 
-### September 29 – Longest Word
+</details>
 
-**File:** [`September-29_Longest_word.py`](September-2025/September-29_Longest_word.py)
+<a id="september-29--longest-word" name="september-29--longest-word"></a>
+<details>
+<summary><b>September 29 – Longest Word</b> — [`September-29_Longest_word.py`](September-2025/September-29_Longest_word.py)</summary>
 
 **Approach**
 
@@ -589,9 +784,11 @@ Remove the periods from the sentence and split it into words. Start with the fir
 
 Only replacing the longest word when a longer one appears means that in a tie the first word is kept, as the challenge requires.
 
-### September 30 – Phone Number Formatter
+</details>
 
-**File:** [`September-30_PhoneNumberFormater.py`](September-2025/September-30_PhoneNumberFormater.py)
+<a id="september-30--phone-number-formatter" name="september-30--phone-number-formatter"></a>
+<details>
+<summary><b>September 30 – Phone Number Formatter</b> — [`September-30_PhoneNumberFormater.py`](September-2025/September-30_PhoneNumberFormater.py)</summary>
 
 **Approach**
 
@@ -600,6 +797,8 @@ Convert the number to a string and build the formatted result in parts using its
 **Why I Chose This Approach**
 
 Building each section separately makes it clear which digits go where and keeps the format easy to check.
+
+</details>
 
 </details>
 
